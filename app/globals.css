@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    var(--font-poppins), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-body-text: var(--body-text);
+
+  /* ========================================
+     PRIMARY: GO COACH BURGUNDY
+     ======================================== */
+
+  --color-primary-50: #fdf0f4;
+  --color-primary-100: #f9d9e3;
+  --color-primary-200: #f2b3c7;
+  --color-primary-300: #e887a5;
+  --color-primary-400: #d9577d;
+  --color-primary-500: #c2184a;
+  --color-primary-600: #9e0038;
+  --color-primary-700: #520113;
+  --color-primary-800: #610018;
+  --color-primary-900: #7a011f;
+  --color-primary-950: #38010e;
+
+  /* ========================================
+     SECONDARY: WHITE
+     ======================================== */
+
+  --color-secondary-50: #ffffff;
+  --color-secondary-100: #ffffff;
+  --color-secondary-200: #ffffff;
+  --color-secondary-300: #ffffff;
+  --color-secondary-400: #ffffff;
+  --color-secondary-500: #ffffff;
+  --color-secondary-600: #ffffff;
+  --color-secondary-700: #ffffff;
+  --color-secondary-800: #ffffff;
+  --color-secondary-900: #ffffff;
+  --color-secondary-950: #ffffff;
+
+  /* ========================================
+     ACCENT: LIGHT BURGUNDY
+     ======================================== */
+
+  --color-accent-50: #fff6f8;
+  --color-accent-100: #ffe9ef;
+  --color-accent-200: #ffd1de;
+  --color-accent-300: #ffb2c7;
+  --color-accent-400: #f783a4;
+  --color-accent-500: #e85b83;
+  --color-accent-600: #c2184a;
+  --color-accent-700: #9e0038;
+  --color-accent-800: #610018;
+  --color-accent-900: #7a011f;
+
+  /* ========================================
+     RADIUS
+     ======================================== */
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+
+  /* ========================================
+     SHADOWS
+     ======================================== */
+
+  --shadow-card: 0 8px 24px -12px rgb(122 1 31 / 0.15);
+  --shadow-soft: 0 24px 48px -20px rgb(122 1 31 / 0.2);
+}
+
+:root {
+  /* ========================================
+     BASE
+     ======================================== */
+
+  --background: #ffffff;
+  --foreground: #141414;
+  --body-text: #141414;
+
+  --surface: #ffffff;
+  --surface-blush: #fff7f9;
+  --surface-muted: #faf9fa;
+
+  --border: #eadde2;
+  --muted-foreground: #3d3d3d;
+
+  /* ========================================
+     BRAND
+     ======================================== */
+
+  --brand-primary: #7a011f;
+  --brand-primary-dark: #610018;
+  --brand-burgundy: #7a011f;
+  --brand-burgundy-hover: #610018;
+  --brand-secondary: #ffffff;
+  --brand-accent: #c2184a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffffff;
+    --foreground: #141414;
+    --body-text: #141414;
+
+    --surface: #ffffff;
+    --surface-blush: #fff7f9;
+    --surface-muted: #faf9fa;
+
+    --border: #f8dde7;
+    --muted-foreground: #3d3d3d;
+
+    --brand-primary: #7a011f;
+    --brand-primary-dark: #610018;
+    --brand-burgundy: #7a011f;
+    --brand-burgundy-hover: #610018;
+    --brand-secondary: #ffffff;
+    --brand-accent: #c2184a;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-surface: var(--surface);
+  --color-surface-blush: var(--surface-blush);
+  --color-surface-muted: var(--surface-muted);
+
+  --color-border: var(--border);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-dark: var(--brand-primary-dark);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  font-feature-settings: "kern" 1, "liga" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  p {
+    font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+    color: var(--body-text);
+  }
+
+  h1 {
+    font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 500;
+    letter-spacing: normal;
+    color: var(--foreground);
+  }
+
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    color: var(--foreground);
+  }
+}
+
+@keyframes trust-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-trust-marquee {
+  animation: trust-marquee 35s linear infinite;
+  will-change: transform;
+}
+
+.animate-amenities-marquee {
+  animation: trust-marquee 45s linear infinite;
+  will-change: transform;
+}
+
+.amenities-marquee:hover .animate-amenities-marquee {
+  animation-play-state: paused;
+}
+
+@keyframes gallery-marquee-left {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes gallery-marquee-right {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-gallery-left {
+  animation: gallery-marquee-left 42s linear infinite;
+  will-change: transform;
+}
+
+.animate-gallery-right {
+  animation: gallery-marquee-right 48s linear infinite;
+  will-change: transform;
+}
+
+.animate-gallery-left:hover,
+.animate-gallery-right:hover,
+.gallery-marquee-container:hover .animate-gallery-left,
+.gallery-marquee-container:hover .animate-gallery-right {
+  animation-play-state: paused;
+}
+
+@keyframes blog-why-progress {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-blog-why-progress {
+  animation: blog-why-progress var(--blog-why-duration, 5.5s) linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-trust-marquee,
+  .animate-amenities-marquee,
+  .animate-gallery-left,
+  .animate-gallery-right {
+    animation-play-state: paused;
+  }
+
+  .animate-blog-why-progress {
+    animation: none;
+    transform: scaleX(1);
+  }
+}
+
