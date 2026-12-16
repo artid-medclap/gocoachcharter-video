@@ -43,14 +43,14 @@ export function Navbar({ isHome, isOverlay }: NavbarProps) {
             : isHome
               ? isOverlay
                 ? "bg-transparent shadow-none"
-                : "bg-white/50 shadow-[0_4px_24px_rgba(53,0,20,0.08)] backdrop-blur-xl"
-              :   "bg-white/50 shadow-[0_4px_24px_rgba(53,0,20,0.04)] backdrop-blur-md",
+                : "bg-white/70 shadow-[0_4px_24px_rgba(53,0,20,0.08)] backdrop-blur-xl"
+              : "bg-white/70 shadow-[0_4px_24px_rgba(53,0,20,0.04)] backdrop-blur-md",
         )}
       >
-        <Container className="flex h-16 items-center justify-between gap-5">
+        <Container className="flex h-16 items-center justify-between gap-4">
           <Logo inverted={isOverlayHeader} />
 
-          <nav  className="hidden items-center gap-8 lg:flex text-[20px] mt-3">
+          <nav  className="hidden items-center gap-8 lg:flex text-[20px]">
           {mainNav.map((item) => {
             const active = pathname === item.href;
 
@@ -67,7 +67,7 @@ export function Navbar({ isHome, isOverlay }: NavbarProps) {
                     type="button"
                     onClick={() => setOpenDropdown((prev) => !prev)}
                     className={cn(
-                      "group/nav relative flex items-center gap-2 py-2 text-[20px] font-medium transition-colors",
+                      "group/nav relative flex items-center gap-1 py-2 text-[20px] font-medium transition-colors",
                       active || openDropdown
                         ? isOverlayHeader
                           ? "text-white"
@@ -148,7 +148,7 @@ export function Navbar({ isHome, isOverlay }: NavbarProps) {
           })}
           </nav>
 
-          <div className="hidden items-center gap-6 lg:mt-3 lg:flex">
+          <div className="hidden items-center gap-6 lg:flex">
           <a
             href={contactPhone.href}
             className={cn(
@@ -164,7 +164,7 @@ export function Navbar({ isHome, isOverlay }: NavbarProps) {
             href={homeSections.getStarted}
             size="sm"
             className={cn(
-              "h-10  border border-transparent whitespace-nowrap hover:!border-[#610018] hover:!bg-white hover:!text-[#610018]",
+              "h-12 border border-transparent whitespace-nowrap hover:!border-[#610018] hover:!bg-white hover:!text-[#610018]",
               isOverlayHeader && "!border-white !bg-white !text-[#610018] hover:!border-white hover:!bg-white/90",
             )}
           >

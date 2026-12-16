@@ -25,9 +25,9 @@ const TOPBAR_SOCIAL_ICONS: Record<
 > = {
   facebook: FacebookIcon,
   instagram: InstagramIcon,
-  twitter: XIcon,
-  linkedin: LinkedInIcon,
-  youtube: YouTubeIcon,
+  // // twitter: XIcon,
+  // linkedin: LinkedInIcon,
+  // youtube: YouTubeIcon,
 };
 
 export function TopBar() {
