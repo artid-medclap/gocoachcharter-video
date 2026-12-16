@@ -32,8 +32,8 @@ export default function HomePage() {
       {/* <CommitmentSection /> */}
       <ServicesSection />
       <AmenitiesSection />
-      <CustomerReviewsSection />
       <ServicesEstimateCtaSection />
+      <CustomerReviewsSection />
     </main>
   );
 }

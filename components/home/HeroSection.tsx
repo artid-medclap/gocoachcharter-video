@@ -260,9 +260,9 @@ export function HeroSection() {
                 presentationIndex === 0 ? "opacity-100" : "opacity-0",
               )}
             >
-              Charter Bus Rental
+               Charter Bus Rental
               <span className="block whitespace-nowrap text-primary-200">
-                Across Alberta
+                Across Western Canada
               </span>
             </h1>
             {SUPPORTING_COPY.map(({ firstHalf, secondHalf }, index) => {

@@ -22,9 +22,9 @@ import { homeSectionMeta } from "@/lib/home-sections";
 const ONBOARD_FEATURES: { icon: LucideIcon; title: string }[] = [
   { icon: Snowflake, title: "Climate Control" },
   { icon: Toilet, title: "Onboard Restrooms" },
-  { icon: Luggage, title: "Overhead Luggage Storage" },
-  { icon: Zap, title: "110 Power Outlets" },
-  { icon: Wifi, title: "Wi-Fi" },
+  // { icon: Luggage, title: "Overhead Luggage Storage" },
+  { icon: Zap, title: "110V Power Outlets" },
+  // { icon: Wifi, title: "Wi-Fi" },
   { icon: Coffee, title: "Cup Holders" },
   { icon: MonitorPlay, title: "Multi Screen Entertainment System" },
   { icon: MapPinCheck, title: "Live Bus Tracking with ETA" },
@@ -84,7 +84,7 @@ export function AmenitiesSection() {
           className="mx-auto"
           title={
             <span className="inline-block text-balance">
-              What&apos;s On{" "}
+              What's On{" "}
               <SectionTitleAccent className="!inline !mt-0">
                 Board?
               </SectionTitleAccent>

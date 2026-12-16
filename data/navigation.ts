@@ -36,9 +36,9 @@ export const mainNav: NavItem[] = [
   },
   { label: "Fleet", href: homeSections.fleet },
   { label: "About Us", href: homeSections.aboutUs },
-  { label: "Gallery", href: homeSections.gallery },
-  { label: "Reviews", href: homeSections.reviews },
-  { label: "Blog", href: homeSections.blog },
+  // { label: "Gallery", href: homeSections.gallery },
+  // { label: "Reviews", href: homeSections.reviews },
+  // { label: "Blog", href: homeSections.blog },
   { label: "FAQ", href: homeSections.amenities },
 ];
 
