@@ -229,7 +229,7 @@ export function CustomerReviewsSection() {
         <SectionHeading
           align="center"
           wide
-          className="mx-auto"
+          className="mx-auto mt-4"
           title={
             <>
               What Our
