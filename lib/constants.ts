@@ -21,9 +21,9 @@ export const CONTACT_ADDRESS = {
 export const SOCIAL_LINKS = {
   facebook: "/contact",
   instagram: "/contact",
-  twitter: "/contact",
-  linkedin: "/contact",
-  youtube: "/contact",
+  // twitter: "/contact",
+  // linkedin: "/contact",
+  // youtube: "/contact",
 } as const;
 
 export type SocialPlatform = keyof typeof SOCIAL_LINKS;
@@ -31,9 +31,9 @@ export type SocialPlatform = keyof typeof SOCIAL_LINKS;
 export const FOOTER_SOCIAL: { platform: SocialPlatform; label: string }[] = [
   { platform: "instagram", label: "Instagram" },
   { platform: "facebook", label: "Facebook" },
-  { platform: "twitter", label: "X (Twitter)" },
-  { platform: "linkedin", label: "LinkedIn" },
-  { platform: "youtube", label: "YouTube" },
+  // { platform: "twitter", label: "X (Twitter)" },
+  // { platform: "linkedin", label: "LinkedIn" },
+  // { platform: "youtube", label: "YouTube" },
 ];
 
 /** Primary CTA: default darker burgundy; hover brand #7a011f (simple color swap). */

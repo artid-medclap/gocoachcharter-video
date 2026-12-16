@@ -17,7 +17,7 @@ export function Logo({ className, inverted = false, linked = true }: LogoProps) 
       height={200}
       width={200}
       alt="GoCoach Charters"
-      className={cn("h-10 sm:h-11 lg:h-12 w-auto object-contain", className)}
+      className={cn("h-9 sm:h-8 lg:h-10 w-auto object-contain", className)}
     />
   );
 

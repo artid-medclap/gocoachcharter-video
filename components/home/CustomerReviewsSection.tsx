@@ -132,7 +132,7 @@ function ReviewCard({
     <article
       data-review-card
       className={cn(
-        "group relative flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border border-primary-100/90 bg-white p-4 shadow-[0_8px_28px_rgba(53,0,20,0.05)] ring-1 ring-inset ring-white transition-all duration-300 hover:-translate-y-0.5 hover:border-primary-200 hover:shadow-[0_14px_36px_rgba(122,1,31,0.08)] sm:p-5",
+        "group relative flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border border-primary-100/90  p-4 shadow-[0_8px_28px_rgba(53,0,20,0.05)] ring-1 ring-inset ring-white transition-all duration-300 hover:-translate-y-0.5 hover:border-primary-200 hover:shadow-[0_14px_36px_rgba(122,1,31,0.08)] sm:p-5",
         className
       )}
     >
@@ -223,7 +223,7 @@ export function CustomerReviewsSection() {
       sectionName={customerReviewsSection.name}
       tone="muted"
       decorated
-      className="overflow-hidden"
+      className="overflow-hidden !pt-0"
     >
       <Container className="relative">
         <SectionHeading

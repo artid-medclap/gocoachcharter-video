@@ -13,7 +13,7 @@ import { SectionHeading, SectionTitleAccent } from "../shared/SectionHeading";
 export function ServicesEstimateCtaSection() {
   return (
     <section
-      className="relative isolate min-h-[28rem] w-full overflow-hidden bg-[#7a011f] sm:min-h-[30rem] xl:min-h-[36rem] xl:bg-white 2xl:min-h-[40rem]"
+      className="relative isolate min-h-[28rem] w-full overflow-hidden bg-[#7a011f] sm:min-h-[30rem] xl:min-h-[29rem] xl:bg-white 2xl:min-h-[35rem]"
       aria-label="Get a charter bus rental estimate"
     >
       {/* Mobile: full-bleed bus behind content */}
@@ -44,7 +44,7 @@ export function ServicesEstimateCtaSection() {
       />
 
       <Container className="relative z-10 flex flex-col items-center justify-start px-4 pb-10 pt-8 text-center sm:px-6 sm:pb-12 sm:pt-10 xl:block xl:items-stretch xl:px-8 xl:pb-0 xl:pt-0 xl:text-left">
-        <div className="flex w-full max-w-md flex-col items-center xl:min-h-[36rem] xl:max-w-none xl:items-start 2xl:min-h-[40rem]">
+        <div className="flex w-full max-w-md flex-col items-center xl:min-h-[29rem] xl:max-w-none xl:items-start 2xl:min-h-[35rem]">
           <div className="relative z-20 flex w-full flex-col items-center xl:absolute xl:inset-x-8 xl:top-16 xl:w-auto xl:max-w-[50%] xl:items-start">
             <Badge
               tone="neutral"

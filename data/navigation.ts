@@ -22,18 +22,18 @@ export const homeSections = {
 } as const;
 
 export const mainNav: NavItem[] = [
-  {
-    label: "Locations",
-    href: homeSections.featuredRoutes,
-    children: [
-      { label: "Calgary", href: homeSections.featuredRoutes },
-      { label: "Edmonton", href: homeSections.featuredRoutes },
-      { label: "Sherwood Park", href: homeSections.featuredRoutes },
-      { label: "Lloydminster", href: homeSections.featuredRoutes },
-      { label: "St. Albert", href: homeSections.featuredRoutes },
-      { label: "Fort Saskatchewan", href: homeSections.featuredRoutes },
-    ],
-  },
+  // {
+  //   label: "Locations",
+  //   href: homeSections.featuredRoutes,
+    // children: [
+    //   { label: "Calgary", href: homeSections.featuredRoutes },
+    //   { label: "Edmonton", href: homeSections.featuredRoutes },
+    //   { label: "Sherwood Park", href: homeSections.featuredRoutes },
+    //   { label: "Lloydminster", href: homeSections.featuredRoutes },
+    //   { label: "St. Albert", href: homeSections.featuredRoutes },
+    //   { label: "Fort Saskatchewan", href: homeSections.featuredRoutes },
+    // ],
+  // },
   { label: "Fleet", href: homeSections.fleet },
   { label: "About Us", href: homeSections.aboutUs },
   // { label: "Gallery", href: homeSections.gallery },

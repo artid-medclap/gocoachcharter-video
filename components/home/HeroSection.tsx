@@ -239,7 +239,7 @@ export function HeroSection() {
         ))}
       </div>
 
-      <div className="absolute inset-0 bg-black/50" aria-hidden />
+      <div className="absolute inset-0 bg-black/32 aria-hidden" />
 
       <Container
         className={cn(

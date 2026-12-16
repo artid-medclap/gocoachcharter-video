@@ -4,6 +4,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { usePathname } from "next/navigation";
 import { useSyncExternalStore } from "react";
 import { cn } from "@/lib/utils";
+import { homeSectionMeta } from "@/lib/home-sections";
 
 function subscribeToScroll(onStoreChange: () => void) {
   window.addEventListener("scroll", onStoreChange, { passive: true });
@@ -12,8 +13,10 @@ function subscribeToScroll(onStoreChange: () => void) {
 
 function getIsScrolled() {
   if (typeof window === "undefined") return false;
-  if (window.matchMedia("(max-width: 1023px)").matches) {
-    return window.scrollY > 0;
+
+  const hero = document.getElementById(homeSectionMeta.hero.id);
+  if (hero !== null) {
+    return hero.getBoundingClientRect().bottom <= 64;
   }
 
   const secondSection =
