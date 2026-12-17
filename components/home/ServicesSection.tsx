@@ -77,15 +77,15 @@ export function ServicesSection() {
           align="center"
           wide
           title={
-            <span className={sectionTitleStackClass}>
-              <span className="block text-foreground">Charter Bus Services</span>
+            <span>
+              <span className="block text-foreground mt-0">Charter Bus Services</span>
               <SectionTitleAccent>For Every Kind of Group</SectionTitleAccent>
             </span>
           }
         />
 
         <div
-          className="mx-auto mt-8 grid max-w-7xl min-w-0 items-stretch gap-4 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-3"
+          className="mx-auto mt-10 grid max-w-7xl min-w-0 items-stretch gap-4 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-3"
         >
           {GROUPS.map((group) => (
             <Link

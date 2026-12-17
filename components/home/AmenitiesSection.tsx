@@ -81,7 +81,6 @@ export function AmenitiesSection() {
         <SectionHeading
           align="center"
           wide
-          className="mx-auto"
           title={
             <span className="inline-block text-balance">
               What's On{" "}
